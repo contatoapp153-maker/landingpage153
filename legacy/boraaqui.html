@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#c90000" />
+  <meta name="description" content="Conheça o BoraAqui!, encontre negócios locais e veja como cadastrar sua empresa no App153." />
+  <title>BoraAqui! | Guia de apresentação e uso</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="boraaqui.css" />
+  <link rel="stylesheet" href="header.css?v=20261023" />
+  <script src="boraaqui.js" defer></script>
+</head>
+<body>
+  <header class="site-header" id="topo">
+    <a class="wordmark wordmark-logo" href="index.html#topo" aria-label="153.Delivery — início"><img src="assets/153-logo.png" alt="" /></a>
+    <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="boraaqui-navigation"><span></span><span></span></button>
+    <nav class="navigation" id="boraaqui-navigation" aria-label="Navegação principal">
+      <a href="index.html#sobre">Sobre</a><a href="equipamentos.html">Equipamentos</a><a href="index.html#portfolio">Sistemas</a><a href="index.html#equipe">Equipe</a><a href="index.html#contato">Contato</a>
+      <a class="nav-cta" href="https://wa.me/5585992584077?text=Ol%C3%A1%21%20Gostaria%20de%20falar%20com%20o%20time%20comercial%20da%20153.Delivery." target="_blank" rel="noopener noreferrer">Fale com nosso time <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" id="apresentacao">
+      <div class="hero-copy">
+        <a class="back-link" href="index.html#portfolio">← Sistemas 153</a>
+        <p class="overline"><i></i> GUIA DE APRESENTAÇÃO</p>
+        <h1>O comércio<br />da sua cidade,<br /><em>mais perto.</em></h1>
+        <p class="hero-text">O BoraAqui! conecta pessoas a empresas, serviços e profissionais locais. Encontre opções por cidade e fale diretamente com o negócio.</p>
+        <div class="hero-actions"><a class="button button-red" href="https://153.delivery" target="_blank" rel="noopener noreferrer">Acessar BoraAqui! <span>↗</span></a><a class="button button-light" href="#tutorial">Ver tutorial <span>↓</span></a></div>
+        <p class="hero-note">Uma plataforma da App153 para descobrir e divulgar negócios locais.</p>
+      </div>
+      <div class="product-window" aria-label="Prévia ilustrativa da busca por negócios locais">
+        <div class="window-bar"><span></span><span></span><span></span><small>BoraAqui! / encontrar negócios</small></div>
+        <div class="window-content">
+          <div class="window-brand"><b>BoraAqui!</b><span>NEGÓCIOS LOCAIS NA SUA CIDADE</span></div>
+          <h2>Encontre negócios<br />perto de você.</h2>
+          <label for="demo-city">Sua cidade</label>
+          <div class="demo-search"><span aria-hidden="true">⌕</span><input id="demo-city" value="Fortaleza" aria-label="Cidade demonstrativa" /><button type="button" id="demo-search-button">Buscar</button></div>
+          <div class="city-chips" role="group" aria-label="Escolha uma cidade"><button type="button" aria-pressed="false">Canindé</button><button type="button" aria-pressed="false">Eusébio</button><button type="button" aria-pressed="true">Fortaleza</button><button type="button" aria-pressed="false">Iguatu</button></div>
+          <div class="demo-result" aria-live="polite"><span class="result-icon">153</span><div><b>Empresas e serviços</b><small>Telefone · endereço · WhatsApp</small></div><span class="result-arrow">→</span></div>
+          <p class="preview-caption">Prévia ilustrativa. A busca real acontece no site BoraAqui!</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="overview" aria-label="Como o BoraAqui conecta pessoas e negócios">
+      <div><span class="overview-number">01</span><b>Escolha a cidade</b><p>Busque onde você está ou selecione uma cidade atendida.</p></div>
+      <div><span class="overview-number">02</span><b>Encontre opções locais</b><p>Pesquise empresas, serviços e profissionais disponíveis.</p></div>
+      <div><span class="overview-number">03</span><b>Fale direto com o negócio</b><p>Use os canais de contato publicados no perfil da empresa.</p></div>
+    </section>
+
+    <section class="tutorial section-wrap" id="tutorial">
+      <div class="section-kicker"><span>GUIA DE USO</span><i></i><span>02 / PARA QUEM PROCURA</span></div>
+      <div class="section-heading"><div><p class="overline">PASSO A PASSO</p><h2>Encontre um negócio<br /><em>na sua cidade.</em></h2></div><p>Use o site do BoraAqui! para descobrir empresas próximas e iniciar contato diretamente com elas.</p></div>
+      <div class="tutorial-grid">
+        <nav class="lesson-tabs" aria-label="Etapas para encontrar um negócio">
+          <button type="button" class="lesson-tab is-active" aria-pressed="true" data-lesson="0"><span>ETAPA 01</span>Informe a cidade</button>
+          <button type="button" class="lesson-tab" aria-pressed="false" data-lesson="1"><span>ETAPA 02</span>Pesquise o que precisa</button>
+          <button type="button" class="lesson-tab" aria-pressed="false" data-lesson="2"><span>ETAPA 03</span>Confira o perfil</button>
+          <button type="button" class="lesson-tab" aria-pressed="false" data-lesson="3"><span>ETAPA 04</span>Entre em contato</button>
+        </nav>
+        <article class="lesson-detail" aria-live="polite"><p id="lesson-label" class="lesson-label">ETAPA 01 DE 04</p><div class="lesson-progress" role="progressbar" aria-label="Progresso do tutorial" aria-valuemin="1" aria-valuemax="4" aria-valuenow="1"><span></span></div><h3 id="lesson-title">Informe a cidade</h3><p id="lesson-copy">Abra o BoraAqui! e digite o nome da cidade no campo de busca. Se preferir, use a opção de localização, quando disponível no seu dispositivo e navegador.</p><div class="lesson-navigation"><button type="button" id="lesson-prev" disabled>← Anterior</button><button type="button" id="lesson-next">Próxima etapa →</button></div></article>
+      </div>
+      <div class="tutorial-video">
+        <div class="video-heading"><div><p class="overline">TUTORIAL EM VÍDEO</p><h3>Veja como funciona.</h3></div><p>Assista ao passo a passo completo para encontrar empresas e serviços na sua cidade.</p></div>
+        <!-- Substitua o conteúdo de .video-placeholder por um <video controls playsinline> ou iframe quando o vídeo estiver pronto. -->
+        <div class="tutorial-video-frame" role="img" aria-label="Espaço reservado para o vídeo tutorial do BoraAqui">
+          <div class="video-placeholder"><span class="video-play-icon" aria-hidden="true"></span><b>O vídeo tutorial estará aqui</b><small>Em breve</small></div>
+          <span class="video-corner-label" aria-hidden="true">BORAAQUI! · GUIA DE USO</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="business-section" id="para-negocios">
+      <div class="section-wrap business-inner">
+        <div class="section-kicker"><span>PARA EMPRESAS E PROFISSIONAIS</span><i></i><span>03 / DIVULGUE SEU NEGÓCIO</span></div>
+        <div class="business-heading"><div><p class="overline">SEJA ENCONTRADO</p><h2>Coloque seu negócio<br /><em>no mapa local.</em></h2></div><p>O site apresenta o cadastro de negócios como uma forma de aparecer para clientes da cidade. Mantenha os dados corretos para facilitar o contato.</p></div>
+        <div class="business-steps">
+          <article><span>01</span><h3>Comece pelo cadastro</h3><p>No BoraAqui!, escolha a opção para cadastrar seu negócio e siga as instruções apresentadas no site.</p></article>
+          <article><span>02</span><h3>Informe dados reais</h3><p>Preencha as informações solicitadas e confira telefone, endereço, categoria e canais de atendimento antes de enviar.</p></article>
+          <article><span>03</span><h3>Revise seu perfil</h3><p>Depois do cadastro, confira como as informações aparecem e mantenha os dados atualizados pelos canais disponíveis.</p></article>
+        </div>
+        <a class="button button-red" href="https://153.delivery" target="_blank" rel="noopener noreferrer">Cadastrar ou acessar <span>↗</span></a>
+        <p class="business-note">A disponibilidade de cadastro, campos e recursos pode variar. Siga as instruções exibidas no site oficial.</p>
+      </div>
+    </section>
+
+    <section class="access-band"><div><p class="overline">PRONTO PARA EXPLORAR?</p><h2>Acesse o BoraAqui!</h2><p>Encontre negócios da sua cidade ou divulgue sua empresa na plataforma.</p></div><a class="button button-white" href="https://153.delivery" target="_blank" rel="noopener noreferrer">Ir para o site <span>↗</span></a></section>
+  </main>
+  <footer class="footer"><a href="index.html#portfolio">← Voltar para os sistemas 153</a><span>App153 · BoraAqui!</span></footer>
+</body>
+</html>

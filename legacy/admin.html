@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex,nofollow" /><title>Administração do catálogo | 153</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="admin.css" /><script src="admin.js" type="module"></script>
+</head>
+<body>
+  <section class="auth-screen" id="auth-screen" hidden>
+    <div class="auth-brand"><a href="index.html"><img src="assets/153-logo.png" alt="153, página inicial" /></a><span>GESTÃO DO CATÁLOGO</span><h1>Seu catálogo.<br /><em>Sempre atualizado.</em></h1><p>Um espaço para a equipe cuidar dos equipamentos que aparecem no site.</p><a href="equipamentos.html">Ver catálogo público ↗</a></div>
+    <div class="auth-card"><p class="eyebrow">ÁREA DA EQUIPE</p><h2 id="auth-title">Entrar no painel</h2><p id="auth-description">Use seu acesso para gerenciar os equipamentos.</p>
+      <form id="auth-form"><label>Usuário<input name="username" autocomplete="username" required minlength="3" maxlength="60" pattern="[a-zA-Z0-9._\-]+" autocapitalize="none" spellcheck="false" /></label><label>Senha<input name="password" type="password" autocomplete="current-password" required maxlength="200" /></label><label id="confirm-password-label" hidden>Confirmar senha<input name="passwordConfirmation" type="password" autocomplete="new-password" maxlength="200" /></label><p id="auth-error" class="error" role="alert"></p><button class="primary" type="submit" id="auth-submit">Entrar <span aria-hidden="true">↗</span></button></form>
+    </div>
+  </section>
+  <div id="loading" class="initial-loading" role="status">Carregando painel…</div>
+  <div class="admin-shell" id="admin-shell" hidden>
+    <aside class="sidebar"><a href="index.html" class="sidebar-logo"><img src="assets/153-logo.png" alt="153" /></a><span class="sidebar-label">ADMINISTRAÇÃO</span><a class="sidebar-active" href="#equipamentos">↗ &nbsp; Equipamentos</a><a href="equipamentos.html" target="_blank" rel="noopener">Ver catálogo público ↗</a><a href="index.html" target="_blank" rel="noopener">Ver landing page ↗</a><div class="sidebar-bottom"><span id="signed-in-user"></span><button id="logout" type="button">Sair da conta</button></div></aside>
+    <main class="admin-main" id="equipamentos"><header class="admin-heading"><div><p class="eyebrow">153 / GESTÃO DO CATÁLOGO</p><h1>Equipamentos</h1><p>Cadastre, atualize e escolha o que aparece no site.</p></div><button class="primary" id="new-product" type="button">+ Novo equipamento</button></header>
+      <div class="admin-stats"><div><span>Total no catálogo</span><strong id="stat-total">—</strong></div><div><span>Publicados no site</span><strong id="stat-live">—</strong></div><div><span>Ocultos / rascunhos</span><strong id="stat-hidden">—</strong></div></div>
+      <div class="sales-reminder"><span aria-hidden="true">↗</span><p><strong>O site é uma vitrine.</strong> Todas as consultas e compras seguem pelo WhatsApp. A venda também pode ser concluída na loja física.</p></div>
+      <section class="inventory-panel" aria-label="Lista de equipamentos"><div class="inventory-toolbar"><label class="admin-search">Buscar equipamento<input id="admin-search" type="search" placeholder="Nome ou categoria" /></label><label>Exibir<select id="admin-visibility"><option value="all">Todos os equipamentos</option><option value="live">Publicados</option><option value="hidden">Ocultos / rascunhos</option></select></label><button class="secondary" id="refresh" type="button">Atualizar lista</button></div>
+        <p class="error panel-error" id="list-error" role="alert"></p><div class="table-scroll"><table><thead><tr><th scope="col">Equipamento</th><th scope="col">Categoria</th><th scope="col">Visibilidade</th><th scope="col">Ações</th></tr></thead><tbody id="product-rows"></tbody></table></div><p id="admin-empty" class="admin-empty" hidden>Nenhum equipamento encontrado.</p>
+      </section>
+      <details class="team-access" id="team-access" hidden><summary>Acessos da equipe</summary><p>Crie um acesso individual para quem vai cadastrar e atualizar os equipamentos.</p><ul id="team-users"></ul><form id="team-form"><label>Novo usuário<input name="username" required minlength="3" maxlength="60" pattern="[a-zA-Z0-9._\-]+" autocomplete="off" /></label><label>Senha inicial (mínimo de 6 caracteres)<input name="password" type="password" required minlength="6" maxlength="200" autocomplete="new-password" /></label><button class="secondary" type="submit">Criar acesso</button></form><p id="team-message" role="status"></p></details>
+      <footer class="admin-footer">153 · Gestão de equipamentos <a href="equipamentos.html" target="_blank" rel="noopener">Abrir catálogo ↗</a></footer>
+    </main>
+  </div>
+  <dialog id="product-dialog" aria-labelledby="editor-title"><form id="product-form"><header class="editor-heading"><div><p class="eyebrow">CATÁLOGO 153</p><h2 id="editor-title">Novo equipamento</h2></div><button class="icon-button" type="button" id="close-editor" aria-label="Fechar editor">×</button></header>
+    <div class="editor-body"><label>Nome do equipamento<input name="name" required maxlength="150" placeholder="Ex.: Impressora térmica GET" /></label><div class="form-columns"><label>Categoria<select name="category" required><option value="computadores">Computadores</option><option value="leitores">Leitores</option><option value="monitores">Monitores</option><option value="impressoras">Impressoras</option><option value="suprimentos">Suprimentos</option></select></label><label>Disponibilidade<select name="availability"><option value="consultar">Consultar com a equipe</option><option value="disponivel">Disponível</option><option value="sob_encomenda">Sob encomenda</option><option value="indisponivel">Indisponível no momento</option></select></label></div><label>Descrição<textarea name="description" required maxlength="1500" rows="3" placeholder="Apresente o equipamento e seu uso no dia a dia."></textarea></label>
+      <fieldset class="photo-fields"><legend>Foto do equipamento</legend><div class="photo-preview" id="photo-preview"><img id="product-preview" alt="Prévia da foto do equipamento" hidden /><span id="photo-placeholder">Prévia da foto</span></div><label>Enviar foto<input type="file" id="image-file" accept="image/png,image/jpeg,image/webp" /></label><p class="field-hint">JPG, PNG ou WebP. Até 5 MB.</p><label>Ou usar o endereço de uma imagem<input name="image" type="text" maxlength="2000" placeholder="https://…" /></label><label>Descrição da foto<input name="imageAlt" maxlength="200" placeholder="Ex.: Impressora preta, vista frontal" /></label><button class="text-button" type="button" id="remove-photo">Remover foto</button></fieldset>
+      <fieldset class="spec-fields"><legend>Características</legend><p class="field-hint">Adicione os dados que ajudam o cliente a escolher, como marca, modelo e conexões.</p><div id="spec-rows"></div><button class="secondary" type="button" id="add-spec">+ Adicionar característica</button></fieldset>
+      <label class="checkbox-label"><input name="published" type="checkbox" /><span><strong>Publicar no catálogo</strong><small>Desmarque para salvar como rascunho ou ocultar o equipamento.</small></span></label><p class="error" id="editor-error" role="alert"></p>
+    </div><footer class="editor-footer"><button class="secondary" type="button" id="cancel-editor">Cancelar</button><button class="primary" type="submit" id="save-product">Salvar equipamento</button></footer>
+  </form></dialog>
+  <p id="toast" class="toast" role="status" hidden></p>
+</body>
+</html>

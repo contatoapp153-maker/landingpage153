@@ -1,0 +1,105 @@
+/* Catalog refinement, loaded after the shared responsive styles. */
+.catalog-hero {
+  background: radial-gradient(ellipse at 95% 0%, #e635260d, transparent 60%), #f8f8f7;
+}
+.catalog-hero .eyebrow,
+.catalog-top .eyebrow { color: #b33b30; font-size: .8rem; }
+.catalog-hero-grid > div > p:last-child { color: #686461; font-size: 1.067rem; }
+.purchase-info { background: #fff; border-color: #e7e4e1; border-radius: 22px; box-shadow: 0 12px 40px #29252504; }
+.purchase-icon { background: #fff1ee; border: 0; color: var(--red); }
+.purchase-info p { color: #716964; font-size: .94rem; }
+.purchase-info a { color: #ac352b; font-size: .94rem; border-color: #ede7e3; }
+.catalog-search { border-radius: 14px; border-color: #e2dfdc; min-height: 54px; color: #817a74; }
+.catalog-search input { font-size: .94rem; }
+.catalog-sidebar > p { color: #776e67; font-size: .8rem; }
+.category-buttons { gap: 8px; }
+.category-buttons button { border-radius: 12px; font-size: .94rem; padding: 14px 12px; color: #6d6560; }
+.category-buttons button:hover { background: #efedeb; }
+.category-buttons button.active { color: #ad3228; background: #fbece9; }
+.category-buttons button > small { font-size: .8rem; }
+.sidebar-help { border-radius: 18px; background: #f1efed; border-color: #e6e1dd; color: #746b64; padding: 24px 20px; }
+.sidebar-help > svg { color: var(--red); }
+.sidebar-help h3 { color: #3f3833; font-size: 1.25rem; }
+.sidebar-help p { font-size: .94rem; }
+.sidebar-help a { font-size: .94rem; color: #a0372e; }
+.catalog-results { min-width: 0; }
+.results-toolbar > p { color: #756d66; font-size: .94rem; }
+.results-toolbar strong { color: #3d3631; }
+.results-toolbar label { color: #746b64; font-size: .94rem; }
+.results-toolbar select { font-size: .94rem; color: #4f4740; }
+.products-grid { gap: 24px; align-items: stretch; }
+.product-card { min-width: 0; border-color: #e5e2df; border-radius: 20px; box-shadow: 0 4px 16px #29252503; }
+.product-card:hover { border-color: #d5c9c4; box-shadow: 0 16px 36px #2925250b; }
+.product-card .product-photo {
+  /* A bounded frame prevents intrinsic image dimensions from growing the grid row. */
+  display: block;
+  height: clamp(240px, 21vw, 310px);
+  flex: 0 0 auto;
+  padding: 0;
+  border-bottom: 1px solid #efedeb;
+  background: #fff;
+}
+.product-photo-frame { position: absolute; inset: 28px 32px 42px; display: block; }
+.product-card .product-photo-frame img {
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  object-position: center;
+}
+.product-card .product-photo:hover img { transform: none; }
+.product-card .product-photo-arrow { width: 34px; height: 34px; bottom: 12px; right: 16px; color: #706760; border-color: #e8e3df; background: #faf9f8; transition: background .2s, color .2s; }
+.product-card .product-photo:hover .product-photo-arrow { background: var(--red); color: #fff; border-color: var(--red); }
+.product-body { padding: 25px; }
+.product-category { color: #a03c31; font-size: .8rem; letter-spacing: .08em; margin-bottom: 13px; }
+.product-body h3 { font-size: 1.4rem; line-height: 1.4; letter-spacing: -.045em; margin-bottom: 12px; }
+.product-body h3 button:hover { color: #ac352b; }
+.product-description { color: #756d67; font-size: 1.067rem; line-height: 1.75; min-height: 56px; margin-bottom: 20px; }
+.product-specs { gap: 8px; margin-bottom: 26px; }
+.product-specs span { border: 0; border-radius: 7px; padding: 7px 10px; color: #6b625b; background: #f4f2f0; font-size: .8rem; }
+.product-bottom .availability,
+.detail-copy .availability { font-size: .8rem; color: #746b64; margin-bottom: 15px; }
+.product-bottom .availability-disponivel,
+.detail-copy .availability-disponivel { color: #526b39; }
+.product-bottom .availability-indisponivel,
+.detail-copy .availability-indisponivel { color: #a45940; }
+.product-whatsapp { border: 1px solid #2c2925; border-radius: 11px; min-height: 48px; background: #2c2925; color: #fff; font-size: .94rem; gap: 10px; justify-content: center; padding: 10px 12px; white-space: normal; text-align: center; }
+.product-whatsapp:hover { background: #b9362b; border-color: #b9362b; color: #fff; }
+.product-detail-link { font-size: .8rem; color: #796e66; padding-top: 17px; gap: 6px; }
+.product-detail-link:hover { color: #ac352b; }
+.catalog-purchase-note { font-size: .87rem; color: #756b63; }
+.catalog-contact { background: #efedeb; }
+.catalog-contact p:last-child { color: #71665e; font-size: 1.067rem; }
+.product-detail { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+.detail-image { min-width: 0; min-height: 0; height: 380px; border-color: #e5e2df; border-radius: 16px; grid-template-rows: minmax(0, 1fr); }
+.detail-image img { width: 100%; height: 100%; min-height: 0; max-height: 100%; object-fit: contain; }
+.detail-copy { min-width: 0; }
+.detail-copy .prose { font-size: 1.067rem; }
+.detail-copy .product-whatsapp { font-size: .94rem; }
+.spec-list { font-size: .94rem; }
+@media (min-width: 751px) and (max-width: 1400px) {
+  .catalog-layout { grid-template-columns: 210px minmax(0, 1fr); gap: 30px; }
+  .products-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 1000px) and (min-width: 751px) {
+  .catalog-layout { grid-template-columns: 175px minmax(0, 1fr); gap: 20px; }
+  .product-body { padding: 20px; }
+}
+@media (max-width: 750px) {
+  .catalog-hero .eyebrow, .catalog-top .eyebrow { font-size: .8rem; }
+  .catalog-hero-grid > div > p:last-child { font-size: 1.067rem; }
+  .catalog-search input { font-size: .94rem; }
+  .category-buttons button { font-size: .94rem; }
+  .results-toolbar { flex-wrap: wrap; }
+  .results-toolbar > p, .results-toolbar select { font-size: .87rem; }
+  .results-toolbar label { font-size: 0; }
+  .product-card .product-photo { height: clamp(250px, 65vw, 340px); }
+  .product-photo-frame { inset: 26px 30px 42px; }
+  .product-description { min-height: 0; }
+  .product-detail { grid-template-columns: minmax(0, 1fr); }
+  .detail-image { height: 280px; max-height: none; }
+  .detail-image img { max-height: 100%; }
+}

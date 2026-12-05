@@ -1,0 +1,15 @@
+{
+  "landing": {
+    "hero": {"eyebrow":"TECNOLOGIA QUE APROXIMA. NEGÓCIOS QUE EVOLUEM.","line1":"Seu negócio.","line2":"O próximo","highlight":"nível.","description":"Sistemas, equipamentos e pessoas conectadas para simplificar sua operação. E abrir espaço para o que vem depois.","button":"Vamos conversar"},
+    "about": {"visible":true,"title":"Seu negócio.\nNossa próxima","highlight":"conexão.","lead":"A gente entende de tecnologia. E de quem está do outro lado do balcão.","description":"Conectamos sistemas, equipamentos e conhecimento para simplificar a rotina de quem empreende. Do varejo ao delivery, a solução começa entendendo o seu negócio."},
+    "systems": {"visible":true,"title":"Soluções diferentes.\nO mesmo","highlight":"propósito.","description":"Cada negócio tem seu ritmo.\nEncontre a solução que acompanha o seu."},
+    "equipment": {"visible":true,"title":"Sua operação.","highlight":"Bem equipada.","description":"Computadores, leitores, monitores, impressoras e suprimentos. Encontre os equipamentos para o dia a dia do seu negócio no nosso catálogo.","button":"Explorar equipamentos"},
+    "network": {"visible":true,"title":"Conectando cidades.\nImpulsionando","highlight":"negócios.","description":"Nossa rede reúne 18 localidades no Ceará. De Carnaubal a Tauá, conectamos tecnologia e automação comercial à realidade de cada negócio."},
+    "team": {"visible":true,"title":"Por trás de tudo,","highlight":"pessoas.","description":"Somos pessoas que transformam tecnologia em soluções para apoiar o dia a dia do varejo e do delivery. Conhecimento técnico, confiabilidade e evolução fazem parte do nosso jeito de trabalhar.","button":"Fale com o nosso time"},
+    "contact": {"visible":true,"eyebrow":"SEU NEGÓCIO TEM UM PRÓXIMO PASSO.","title":"E ele começa","highlight":"com um oi.","description":"Conte o que você precisa.\nVamos encontrar um caminho juntos.","button":"Converse com a 153"},
+    "order":["about","systems","equipment","network","team","custom","faq","contact"]
+  },
+  "blocks": [],
+  "videos": [],
+  "faqs": []
+}

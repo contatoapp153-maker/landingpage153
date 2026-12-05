@@ -1,0 +1,31 @@
+{
+  "name": "153-delivery",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "start": "node scripts/start.mjs",
+    "test": "python -m unittest test_catalog test_security test_local_server test_persistence test_email_setup",
+    "check:email": "python check_email.py",
+    "test:persistence": "python -m unittest test_persistence -v",
+    "test:browser": "node scripts/check-admin-browser.mjs",
+    "test:responsive": "node scripts/check-responsive-browser.mjs",
+    "test:map": "node scripts/check-map-browser.mjs",
+    "test:content": "node scripts/check-content-browser.mjs",
+    "package:delivery": "npm run build && python scripts/package-delivery.py"
+  },
+  "dependencies": {
+    "leaflet": "1.9.4",
+    "lucide-react": "1.73.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-router-dom": "7.18.5"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "6.3.0",
+    "vite": "8.3.8"
+  }
+}

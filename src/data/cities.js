@@ -1,0 +1,20 @@
+export const cities = [
+    { name: 'Canindé', lat: -4.3503, lng: -39.3131, headquarters: true },
+    { name: 'Fortaleza', lat: -3.7192, lng: -38.5431 },
+    { name: 'Caucaia', lat: -3.7334, lng: -38.6451 },
+    { name: 'Maranguape', lat: -3.8923, lng: -38.6835 },
+    { name: 'Sobral', lat: -3.6839, lng: -40.3563 },
+    { name: 'Santa Quitéria', lat: -4.3337, lng: -40.1545 },
+    { name: 'São Gonçalo do Amarante', lat: -3.60722, lng: -38.96833 },
+    { name: 'Pecém', lat: -3.5487, lng: -38.82773 },
+    { name: 'Pindoretama', lat: -4.02652, lng: -38.30668 },
+    { name: 'Paramoti', lat: -4.09645, lng: -39.23904 },
+    { name: 'Cascavel', lat: -4.12967, lng: -38.2412 },
+    { name: 'São Benedito', lat: -4.04844, lng: -40.8646 },
+    { name: 'Caridade', lat: -4.23222, lng: -39.1925 },
+    { name: 'Caiçara', lat: -4.3105, lng: -39.45155, detail: 'Distrito de Canindé' },
+    { name: 'Carnaubal', lat: -4.1667, lng: -40.9428 },
+    { name: 'Boa Viagem', lat: -5.2078, lng: -39.5411 },
+    { name: 'Tianguá', lat: -3.7286, lng: -40.9914 },
+    { name: 'Tauá', lat: -6.0031, lng: -40.2928 }
+  ];

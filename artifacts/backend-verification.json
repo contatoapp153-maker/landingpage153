@@ -1,0 +1,52 @@
+{
+  "date": "2026-11-30",
+  "scope": "Local application and temporary-data tests; no public hosting or real SMTP delivery tested.",
+  "automatedTests": {
+    "passed": 49,
+    "failed": 0
+  },
+  "browser": {
+    "admin": "passed",
+    "editorialContentReloadAndStoredXss": "passed"
+  },
+  "persistence": {
+    "fullProcessRestarts": 3,
+    "passed": true,
+    "records": [
+      "accounts",
+      "categories",
+      "products",
+      "images",
+      "drafts",
+      "videos",
+      "faqs",
+      "landing",
+      "publication",
+      "deletion",
+      "disabledAccounts"
+    ]
+  },
+  "security": {
+    "concurrentSaves": "passed",
+    "storageFailureRollback": "passed",
+    "hostValidation": "passed",
+    "jsonValidation": "passed",
+    "strictProductVersion": "passed",
+    "authorization": "passed",
+    "csrf": "passed",
+    "sessionRevocation": "passed",
+    "knownDependencyVulnerabilities": 0
+  },
+  "existingDatabaseIntegrity": "ok",
+  "localHttp": {
+    "/": 200,
+    "/admin": 200,
+    "/api/session": 200,
+    "/api/content": 200,
+    "/api/products": 200,
+    "/api/admin/content": 401,
+    "/api/admin/products": 401,
+    "/.data/catalog.sqlite3": 404,
+    "/content.py": 404
+  }
+}

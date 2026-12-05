@@ -1,0 +1,792 @@
+[
+  {
+    "id": "976b7cf5-67ae-4103-9e47-bd5642ca9735",
+    "name": "Gabinete TCN C5012",
+    "category": "computadores",
+    "description": "Gabinete para compor uma estação de automação comercial.",
+    "image": "https://lojaibyte.vteximg.com.br/arquivos/ids/444022-1200-1200/gabinete-sem-fonte-office-tcn-3.jpg?v=638966769349300000",
+    "imageAlt": "Gabinete TCN C5012 preto, vista frontal e lateral",
+    "specs": [
+      {
+        "label": "Marca",
+        "value": "TCN"
+      },
+      {
+        "label": "Cor do gabinete",
+        "value": "Preto"
+      },
+      {
+        "label": "Uso ideal",
+        "value": "Trabalho / dia a dia"
+      },
+      {
+        "label": "Processador",
+        "value": "Intel Core i5"
+      },
+      {
+        "label": "Memória",
+        "value": "8GB (1x 8GB) DDR3"
+      },
+      {
+        "label": "Armazenamento",
+        "value": "SSD 240GB SATA"
+      },
+      {
+        "label": "Drives",
+        "value": "Não possui"
+      },
+      {
+        "label": "Placa-mãe",
+        "value": "PLACA H61-M S1155 DDR3 NVME GET"
+      }
+    ],
+    "published": true,
+    "availability": "consultar",
+    "position": 0,
+    "version": 1
+  },
+  {
+    "id": "27030272-15bf-4856-89a4-4553e7654acf",
+    "name": "Teclado TCN para PC",
+    "category": "computadores",
+    "description": "Teclado preto com layout ABNT2 e conexão USB.",
+    "image": "https://http2.mlstatic.com/D_NQ_NP_2X_614876-MLA108241492032_032026-F.webp",
+    "imageAlt": "Teclado TCN preto, layout ABNT2, para PC",
+    "specs": [
+      {
+        "label": "Marca",
+        "value": "TCN"
+      },
+      {
+        "label": "Modelo",
+        "value": "Escritório básico PC"
+      },
+      {
+        "label": "Cor",
+        "value": "Preto"
+      },
+      {
+        "label": "Layout",
+        "value": "ABNT2"
+      },
+      {
+        "label": "Idioma",
+        "value": "Português Brasil"
+      },
+      {
+        "label": "Teclas anti-ghost",
+        "value": "Não"
+      },
+      {
+        "label": "É teclado numérico",
+        "value": "Não"
+      },
+      {
+        "label": "Fabricante",
+        "value": "TCN"
+      },
+      {
+        "label": "Tecnologia de switch",
+        "value": "Mecânico"
+      },
+      {
+        "label": "Sem fio",
+        "value": "Não"
+      },
+      {
+        "label": "Conectividade",
+        "value": "USB"
+      },
+      {
+        "label": "Hot-swappable",
+        "value": "Não"
+      },
+      {
+        "label": "Tamanho",
+        "value": "Full size"
+      },
+      {
+        "label": "Inclui acessórios",
+        "value": "Não"
+      },
+      {
+        "label": "Arquitetura",
+        "value": "Membrana"
+      },
+      {
+        "label": "Retroiluminação",
+        "value": "Não"
+      },
+      {
+        "label": "Tela",
+        "value": "Não"
+      },
+      {
+        "label": "Para uma mão",
+        "value": "Não"
+      },
+      {
+        "label": "Resistente a salpicos",
+        "value": "Não"
+      },
+      {
+        "label": "Cabo removível",
+        "value": "Não"
+      },
+      {
+        "label": "Comprimento do cabo",
+        "value": "1,7 m"
+      },
+      {
+        "label": "Descanso de pulso",
+        "value": "Não"
+      },
+      {
+        "label": "Touchpad",
+        "value": "Não"
+      },
+      {
+        "label": "Com teclado numérico",
+        "value": "Sim"
+      },
+      {
+        "label": "Trackball",
+        "value": "Não"
+      }
+    ],
+    "published": true,
+    "availability": "consultar",
+    "position": 1,
+    "version": 1
+  },
+  {
+    "id": "d1058601-9e14-4a66-ba12-ed1950c28e0e",
+    "name": "Mouse óptico TCN com fio",
+    "category": "computadores",
+    "description": "Mouse convencional USB para o dia a dia de trabalho.",
+    "image": "https://http2.mlstatic.com/D_NQ_NP_2X_988694-MLA100003832201_112025-F.webp",
+    "imageAlt": "Mouse óptico TCN preto com fio USB",
+    "specs": [
+      {
+        "label": "Marca",
+        "value": "TCN"
+      },
+      {
+        "label": "Linha",
+        "value": "67356"
+      },
+      {
+        "label": "Modelo",
+        "value": "Com fio USB"
+      },
+      {
+        "label": "Cor",
+        "value": "Preto"
+      },
+      {
+        "label": "Sensor",
+        "value": "Óptico"
+      },
+      {
+        "label": "Resolução",
+        "value": "1.200 dpi"
+      },
+      {
+        "label": "Modelo alfanumérico",
+        "value": "Para o dia a dia trabalho"
+      },
+      {
+        "label": "Comprimento",
+        "value": "9,5 cm"
+      },
+      {
+        "label": "Largura",
+        "value": "5,5 cm"
+      },
+      {
+        "label": "Altura",
+        "value": "3,3 cm"
+      },
+      {
+        "label": "Sistemas operacionais compatíveis",
+        "value": "Windows, macOS, Linux"
+      },
+      {
+        "label": "Sem fio",
+        "value": "Não"
+      },
+      {
+        "label": "Velocidade máxima",
+        "value": "30 ips"
+      },
+      {
+        "label": "Quantidade de botões",
+        "value": "2"
+      },
+      {
+        "label": "Orientação da mão",
+        "value": "Destro"
+      },
+      {
+        "label": "Bluetooth",
+        "value": "Não"
+      },
+      {
+        "label": "Com fio",
+        "value": "Sim"
+      },
+      {
+        "label": "Fabricante",
+        "value": "TCN"
+      },
+      {
+        "label": "Acessórios incluídos",
+        "value": "1x Mouse Óptico com Fio USB"
+      }
+    ],
+    "published": true,
+    "availability": "consultar",
+    "position": 2,
+    "version": 1
+  },
+  {
+    "id": "003952be-d493-4fac-ab63-1757445a9ef5",
+    "name": "Mini hub GET USB 3.0 — 4 portas",
+    "category": "computadores",
+    "description": "Expansão de conectividade USB para periféricos e acessórios da operação.",
+    "image": "https://http2.mlstatic.com/D_NQ_NP_2X_813308-MLB106893066996_022026-F-mini-hub-usb-30-com-04-portas-get.webp",
+    "imageAlt": "Mini hub USB 3.0 GET preto com quatro portas",
+    "specs": [
+      {
+        "label": "Marca",
+        "value": "GET"
+      },
+      {
+        "label": "Modelo",
+        "value": "Adaptador USB 3.0"
+      },
+      {
+        "label": "Cor",
+        "value": "Preto"
+      },
+      {
+        "label": "Portas",
+        "value": "4"
+      },
+      {
+        "label": "Taxa de transferência",
+        "value": "8 Gbps"
+      },
+      {
+        "label": "Sistemas operacionais compatíveis",
+        "value": "Windows, macOS, Linux"
+      },
+      {
+        "label": "Versões de USB compatíveis",
+        "value": "3.0"
+      },
+      {
+        "label": "Proteção contra sobrecarga",
+        "value": "Sim"
+      },
+      {
+        "label": "Botão de ligar/desligar",
+        "value": "Não"
+      },
+      {
+        "label": "Luz indicadora de funcionamento",
+        "value": "Sim"
+      },
+      {
+        "label": "Fabricante",
+        "value": "GET"
+      },
+      {
+        "label": "Modelo alfanumérico",
+        "value": "energia 5V 1A (até 5W"
+      }
+    ],
+    "published": true,
+    "availability": "consultar",
+    "position": 3,
+    "version": 1
+  },
+  {
+    "id": "784f5e4a-64b8-44d2-8c49-757bfe13cd2f",
+    "name": "Adaptador GET Dual Band 600 Mbps",
+    "category": "computadores",
+    "description": "Adaptador USB com conectividade WLAN e antena interna.",
+    "image": "https://http2.mlstatic.com/D_NQ_NP_2X_756316-MLA112023451830_062026-F.webp",
+    "imageAlt": "Adaptador wireless USB GET Dual Band 600 Mbps",
+    "specs": [
+      {
+        "label": "Marca",
+        "value": "GET"
+      },
+      {
+        "label": "Modelo",
+        "value": "Get Dual Band 600 Mbps"
+      },
+      {
+        "label": "Interface",
+        "value": "USB"
+      },
+      {
+        "label": "Conectividade",
+        "value": "WLAN"
+      },
+      {
+        "label": "Taxa de transferência",
+        "value": "600 Mbps"
+      },
+      {
+        "label": "Tipo de antena",
+        "value": "Interna"
+      },
+      {
+        "label": "Fabricante",
+        "value": "GET"
+      },
+      {
+        "label": "Homologação Anatel Nº",
+        "value": "020912516670"
+      },
+      {
+        "label": "Altura × largura",
+        "value": "15 cm × 9 cm"
+      }
+    ],
+    "published": true,
+    "availability": "consultar",
+    "position": 4,
+    "version": 1
+  },
+  {
+    "id": "e3d52b3f-0750-4509-ad42-56ca25d98e1f",
+    "name": "Adaptador Knup HB-T66 USB para RJ45",
+    "category": "computadores",
+    "description": "Adaptador de rede com conexão USB e saída RJ45.",
+    "image": "https://http2.mlstatic.com/D_NQ_NP_2X_887229-MLB90666387349_082025-F.webp",
+    "imageAlt": "Adaptador Knup HB-T66 com entrada USB e saída RJ45",
+    "specs": [
+      {
+        "label": "Marca",
+        "value": "Knup"
+      },
+      {
+        "label": "Modelo",
+        "value": "HB-T66"
+      },
+      {
+        "label": "Material",
+        "value": "Plástico"
+      },
+      {
+        "label": "Conector de entrada",
+        "value": "USB (1)"
+      },
+      {
+        "label": "Conector de saída",
+        "value": "RJ45 (1)"
+      }
+    ],
+    "published": true,
+    "availability": "consultar",
+    "position": 5,
+    "version": 1
+  },
+  {
+    "id": "afee4f67-332f-439e-b332-7cf015ae4895",
+    "name": "Placa PCI Express Knup KP-T105",
+    "category": "computadores",
+    "description": "Placa de expansão com conectividade serial e paralela para computadores compatíveis.",
+    "image": "https://http2.mlstatic.com/D_NQ_NP_2X_772221-MLA99489113372_112025-F.webp",
+    "imageAlt": "Placa de expansão PCI Express Knup KP-T105 com portas seriais e paralela",
+    "specs": [
+      {
+        "label": "Marca",
+        "value": "Knup"
+      },
+      {
+        "label": "Modelo",
+        "value": "KP-T105"
+      },
+      {
+        "label": "Interface com a placa-mãe",
+        "value": "PCI-e"
+      },
+      {
+        "label": "Portas de entrada",
+        "value": "3"
+      },
+      {
+        "label": "Tipos de portas",
+        "value": "DB25 · Serial"
+      },
+      {
+        "label": "Tipo de placa de expansão",
+        "value": "1 × PCI-e"
+      },
+      {
+        "label": "Tipos de expansão",
+        "value": "Serial · Paralela"
+      },
+      {
+        "label": "Posição das portas",
+        "value": "Externas"
+      },
+      {
+        "label": "Velocidade de transferência",
+        "value": "2 MB/s"
+      },
+      {
+        "label": "Plug and play",
+        "value": "Sim"
+      },
+      {
+        "label": "Inclui drivers",
+        "value": "Sim"
+      },
+      {
+        "label": "Inclui acessórios",
+        "value": "Sim — parafusos"
+      },
+      {
+        "label": "Compatibilidade serial",
+        "value": "RS232 · RS485 · RS422"
+      },
+      {
+        "label": "Largura",
+        "value": "6,54 cm"
+      },
+      {
+        "label": "Altura",
+        "value": "6 cm"
+      },
+      {
+        "label": "Profundidade",
+        "value": "1,6 cm"
+      },
+      {
+        "label": "É gamer",
+        "value": "Não"
+      }
+    ],
+    "published": true,
+    "availability": "consultar",
+    "position": 6,
+    "version": 1
+  },
+  {
+    "id": "8afc3b54-f69a-41ed-8d75-fffe9f80d38d",
+    "name": "Leitor de código de barras GET LT-100",
+    "category": "leitores",
+    "description": "Leitor manual GET para operações comerciais.",
+    "image": "https://lojaibyte.vteximg.com.br/arquivos/ids/445907-1200-1200/leitor-de-codigos-de-barras-usb-get-lt-100-1d-preto-02-min.jpg?v=638999357063200000",
+    "imageAlt": "Leitor de código de barras GET LT-100 preto",
+    "specs": [
+      {
+        "label": "Marca",
+        "value": "GET"
+      },
+      {
+        "label": "Modelo",
+        "value": "LT-100"
+      },
+      {
+        "label": "Alimentação",
+        "value": "127/220 V"
+      },
+      {
+        "label": "Conector",
+        "value": "USB"
+      },
+      {
+        "label": "Leitura",
+        "value": "2D"
+      },
+      {
+        "label": "Cor",
+        "value": "Preto"
+      },
+      {
+        "label": "Suporte",
+        "value": "Não incluso"
+      },
+      {
+        "label": "Tipo",
+        "value": "De mão"
+      },
+      {
+        "label": "Sensor",
+        "value": "CMOS"
+      },
+      {
+        "label": "Digitalização",
+        "value": "Laser linear"
+      },
+      {
+        "label": "Fabricante",
+        "value": "TECNO INDUSTRIA E COMERCIO DE COMPUTADORES LTDA"
+      },
+      {
+        "label": "Fonte de luz",
+        "value": "LED branco e vermelho"
+      },
+      {
+        "label": "Sem fio",
+        "value": "Não"
+      },
+      {
+        "label": "Bluetooth",
+        "value": "Não"
+      },
+      {
+        "label": "Tela digital",
+        "value": "Não"
+      }
+    ],
+    "published": true,
+    "availability": "consultar",
+    "position": 7,
+    "version": 1
+  },
+  {
+    "id": "4741afae-6b0c-4cc7-ac8f-45aa2816a22d",
+    "name": "Monitor TCN 20″ — modelo 73575",
+    "category": "monitores",
+    "description": "Monitor para compor o ponto de atendimento.",
+    "image": "https://cdn.shoppub.io/cdn-cgi/image/w%3D1000%2Ch%3D1000%2Cq%3D80%2Cf%3Dauto/oficinadosbits/media/uploads/produtos/foto/gawfwfcq/file.png",
+    "imageAlt": "Monitor TCN de 20 polegadas, modelo 73575",
+    "specs": [
+      {
+        "label": "Marca",
+        "value": "TCN"
+      },
+      {
+        "label": "Modelo",
+        "value": "73575"
+      },
+      {
+        "label": "Garantia",
+        "value": "12 meses"
+      },
+      {
+        "label": "Fabricante",
+        "value": "TCN"
+      },
+      {
+        "label": "Quantidade",
+        "value": "1 unidade"
+      },
+      {
+        "label": "Tela",
+        "value": "20 polegadas"
+      },
+      {
+        "label": "Resolução",
+        "value": "1600 × 900"
+      },
+      {
+        "label": "Conexões",
+        "value": "HDMI · VGA"
+      }
+    ],
+    "published": true,
+    "availability": "consultar",
+    "position": 8,
+    "version": 1
+  },
+  {
+    "id": "417f0e1f-3e76-43ee-a662-7c5e607a1f40",
+    "name": "Impressora térmica TOMATE MDK-2054L",
+    "category": "impressoras",
+    "description": "Impressora térmica monocromática para impressão de etiquetas.",
+    "image": "https://http2.mlstatic.com/D_NQ_NP_2X_910389-MLA99516933796_112025-F.webp",
+    "imageAlt": "Impressora térmica TOMATE MDK-2054L preta",
+    "specs": [
+      {
+        "label": "Marca",
+        "value": "Tomate"
+      },
+      {
+        "label": "Modelo",
+        "value": "MDK-2054L"
+      },
+      {
+        "label": "Cor",
+        "value": "Preto"
+      },
+      {
+        "label": "Tipo",
+        "value": "Térmica"
+      },
+      {
+        "label": "Modelo alfanumérico",
+        "value": "MDK-2054L"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "Não"
+      },
+      {
+        "label": "Entrada USB",
+        "value": "Sim"
+      },
+      {
+        "label": "Bluetooth",
+        "value": "Não"
+      },
+      {
+        "label": "Largura",
+        "value": "10,8 cm"
+      },
+      {
+        "label": "Tecnologia de impressão",
+        "value": "Térmica"
+      },
+      {
+        "label": "Tipo de impressão",
+        "value": "Monocromática"
+      },
+      {
+        "label": "Função",
+        "value": "Imprimir"
+      }
+    ],
+    "published": true,
+    "availability": "consultar",
+    "position": 9,
+    "version": 1
+  },
+  {
+    "id": "58aa489f-b4fe-4dd3-a016-692d8c1b0fd9",
+    "name": "Impressora térmica não fiscal GET",
+    "category": "impressoras",
+    "description": "Impressora térmica com interfaces para diferentes configurações de operação.",
+    "image": "https://images.tcdn.com.br/img/img_prod/833676/impressora_nao_fiscal_usb_ethernet_get_6587_1_6f9f77df59cccd8432a825c48b971593.jpg",
+    "imageAlt": "Impressora térmica não fiscal GET",
+    "specs": [
+      {
+        "label": "Conexões",
+        "value": "USB · Serial · Ethernet"
+      },
+      {
+        "label": "Resolução",
+        "value": "203 DPI"
+      },
+      {
+        "label": "Velocidade",
+        "value": "300 mm/s"
+      }
+    ],
+    "published": true,
+    "availability": "consultar",
+    "position": 10,
+    "version": 1
+  },
+  {
+    "id": "21cee197-3f90-41ee-89bb-ca784b3ed243",
+    "name": "Etiqueta térmica 40 × 25 mm — 2 colunas",
+    "category": "suprimentos",
+    "description": "Rolo com 2.000 etiquetas autoadesivas de papel térmico branco liso, sem ribbon.",
+    "image": "https://http2.mlstatic.com/D_NQ_NP_2X_766838-MLB69679972503_052023-F-2000-etiqueta-termica-40x25mm-2-colunas-mercado-full.webp",
+    "imageAlt": "Rolo com 2.000 etiquetas térmicas brancas, 40 × 25 mm, duas colunas",
+    "specs": [
+      {
+        "label": "Marca",
+        "value": "Padrão Etiquetas"
+      },
+      {
+        "label": "Modelo",
+        "value": "MLBT040025U011"
+      },
+      {
+        "label": "Cor",
+        "value": "Branco"
+      },
+      {
+        "label": "Quantidade",
+        "value": "2.000 unidades"
+      },
+      {
+        "label": "Medida",
+        "value": "4 × 2,5 cm"
+      },
+      {
+        "label": "Desenho impresso",
+        "value": "Branco liso"
+      },
+      {
+        "label": "Formato de venda",
+        "value": "Unidade"
+      },
+      {
+        "label": "Tipo de papel",
+        "value": "Térmico, não usa ribbon"
+      },
+      {
+        "label": "Tipo de adesão",
+        "value": "Autoadesiva"
+      },
+      {
+        "label": "Material",
+        "value": "Papel térmico"
+      }
+    ],
+    "published": true,
+    "availability": "consultar",
+    "position": 11,
+    "version": 1
+  },
+  {
+    "id": "1626c9db-82a0-4280-b39e-5388653fcbdf",
+    "name": "Etiqueta Ilabel 33 × 21 mm — kit com 12",
+    "category": "suprimentos",
+    "description": "Etiqueta branca em couché adesivo acrílico, com acabamento fosco.",
+    "image": "https://http2.mlstatic.com/D_NQ_NP_2X_988617-MLA95658490810_102025-F.webp",
+    "imageAlt": "Rolo de etiquetas Ilabel brancas 33 × 21 mm, 12 unidades",
+    "specs": [
+      {
+        "label": "Marca",
+        "value": "Ilabel Etiquetas"
+      },
+      {
+        "label": "Tamanho do papel",
+        "value": "33 × 21 mm"
+      },
+      {
+        "label": "Tipo de papel",
+        "value": "Couché adesivo acrílico"
+      },
+      {
+        "label": "Gramagem",
+        "value": "60 g"
+      },
+      {
+        "label": "Cor",
+        "value": "Branco"
+      },
+      {
+        "label": "Formato de venda",
+        "value": "Kit"
+      },
+      {
+        "label": "Unidades por kit",
+        "value": "12"
+      },
+      {
+        "label": "Comprimento × largura",
+        "value": "3,3 × 2,1 cm"
+      },
+      {
+        "label": "Acabamento",
+        "value": "Fosco"
+      }
+    ],
+    "published": true,
+    "availability": "consultar",
+    "position": 12,
+    "version": 1
+  }
+]

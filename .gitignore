@@ -1,0 +1,12 @@
+.data/
+__pycache__/
+*.pyc
+node_modules/
+.npm-cache/
+dist/
+artifacts/responsive/
+artifacts/*.zip
+artifacts/*.sha256
+.env
+.env.*
+!.env.example

@@ -1,0 +1,139 @@
+/* Shared sizing and touch targets; page-specific designs keep their colors. */
+:root { font-size: 100%; }
+/* Keep the warm brand palette readable on the light surfaces. */
+:root { --muted: #6d645b; }
+.prose, .section-heading > p, .principles p { font-size: 1rem; }
+.auth-layout .auth-card > p:not(.eyebrow), .auth-layout .auth-form > label,
+.auth-layout .auth-story > .text-link, .auth-layout .auth-copyright,
+.admin-layout .admin-heading > div > p:last-child,
+.admin-layout .stat-card > span, .admin-layout .stat-card > small,
+.admin-layout .inventory-category, .admin-layout .inventory-bottom,
+.admin-layout .inventory-tabs button, .admin-layout .sidebar-user,
+.admin-layout .sidebar-user small, .modal .field-hint,
+.modal .editor-fields > label, .modal .field-columns > label,
+.modal .spec-list dt, .modal .preview-card p { color: #706047; }
+.auth-layout .auth-form input, .modal .editor-fields input:not([type=file]),
+.modal .editor-fields textarea, .modal .editor-fields select { color: #443d33; }
+.auth-layout .auth-form input::placeholder, .admin-layout input::placeholder,
+.modal input::placeholder, .modal textarea::placeholder { color: #78684f; }
+.admin-layout .sales-note, .admin-layout .sales-note p,
+.admin-layout .badge-live, .modal .publish-toggle strong,
+.modal .publish-toggle small { color: #536235; }
+.auth-layout .auth-form > label, .auth-layout .auth-copyright { font-size: .875rem; }
+.admin-menu-toggle { display: none; }
+.auth-layout > *, .admin-layout > *, .team-access-grid > *, .catalog-top > *, .modal-header > div { min-width: 0; }
+.auth-layout .auth-form input, .admin-layout input, .admin-layout select, .modal input:not([type=file]), .modal select, .modal textarea { font-size: 1rem; }
+.admin-layout label, .modal label, .admin-layout .field-hint, .modal .field-hint { font-size: .875rem; line-height: 1.65; }
+.auth-layout .auth-form .button, .admin-layout .button, .modal .button { font-size: .875rem; min-height: 44px; white-space: normal; line-height: 1.5; }
+.auth-layout .auth-form .button { justify-content: center; padding-block: 12px; }
+.auth-layout .auth-card > p:not(.eyebrow) { font-size: 1rem; }
+.auth-layout .auth-card h2, .team-user-list strong, .registration-panel strong, .panel-heading h2 { overflow-wrap: anywhere; }
+.admin-layout .team-form, .admin-layout .team-user-list, .admin-layout .registration-panel { min-width: 0; }
+.admin-layout .team-form label { font-size: .875rem; }
+.admin-layout .team-user-list > div { min-width: 0; overflow-wrap: anywhere; }
+.admin-layout .team-user-list button { min-height: 44px; font-size: .875rem; }
+.admin-layout .sidebar-user > div { min-width: 0; }
+.admin-layout .sidebar-user strong { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.admin-layout .inventory-product > div { min-width: 0; }
+.admin-layout .inventory-product h3 { font-size: .9375rem; }
+.admin-layout .panel-heading p { font-size: 1rem; }
+.admin-layout .team-user-list strong, .admin-layout .team-user-list .badge { font-size: .875rem; }
+.admin-layout .inventory-tabs button, .admin-layout .inventory-category { font-size: .875rem; }
+.admin-layout .inventory-toolbar > select { font-size: .875rem; }
+.admin-layout .inventory-actions button { min-width: 44px; min-height: 44px; justify-content: center; }
+.admin-layout .inventory-actions { gap: 4px; }
+.admin-layout .inventory-actions button > span { display: none; }
+.admin-layout .inventory-row, .admin-layout .inventory-table-header { grid-template-columns: minmax(160px, 1.6fr) minmax(85px, .65fr) 100px 140px; }
+.modal .icon-button, .admin-layout .icon-button { min-width: 44px; min-height: 44px; }
+.modal .modal-header h2 { overflow-wrap: anywhere; }
+.modal .password-input > button, .auth-layout .password-input > button { min-width: 44px; }
+.modal { overscroll-behavior: contain; }
+body:has(dialog[open]) { overflow: hidden; }
+.modal .modal-actions { padding-bottom: max(16px, env(safe-area-inset-bottom)); }
+.modal .error-message, .admin-layout .error-message { font-size: .875rem; }
+
+@media (max-width: 1100px) and (min-width: 981px) {
+  .admin-layout .inventory-category, .admin-layout .inventory-table-header > span:nth-child(2) { display: none; }
+  .admin-layout .inventory-row, .admin-layout .inventory-table-header { grid-template-columns: minmax(140px, 1fr) 85px 140px; gap: 10px; }
+}
+
+@media (max-width: 980px) {
+  .admin-layout { display: block; }
+  .admin-layout .admin-sidebar { position: relative; height: auto; display: grid; grid-template-columns: minmax(0, 1fr) auto auto; gap: 12px; align-items: center; padding: 18px 5%; border-right: 0; border-bottom: 1px solid var(--line); }
+  .admin-layout .admin-sidebar > .logo { margin: 0; }
+  .admin-layout .admin-sidebar > .logo img { width: 86px; height: auto; }
+  .admin-layout .sidebar-eyebrow { display: none; }
+  .admin-layout .sidebar-user { grid-column: 2; grid-row: 1; margin: 0; padding: 0; border: 0; gap: 8px; }
+  .admin-layout .sidebar-user strong { font-size: .875rem; max-width: 110px; }
+  .admin-layout .sidebar-user small { font-size: .75rem; }
+  .admin-layout .admin-menu-toggle { display: inline-flex; grid-column: 3; grid-row: 1; }
+  .admin-layout .admin-sidebar nav { display: none; grid-column: 1 / -1; padding-top: 14px; border-top: 1px solid var(--line); }
+  .admin-layout .admin-sidebar nav.is-open { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .admin-layout .admin-sidebar nav > a, .admin-layout .admin-sidebar nav > button { display: flex; width: 100%; font-size: .875rem; min-height: 48px; padding: 12px; gap: 10px; }
+  .admin-layout .admin-sidebar nav svg { width: 18px; }
+  .admin-layout .admin-sidebar nav > button > span { font-size: .75rem; }
+  .admin-layout .admin-topbar { min-height: 54px; height: auto; padding: 6px 5%; flex-wrap: wrap; gap: 8px; }
+  .admin-layout .admin-topbar > span { font-size: .75rem; }
+  .admin-layout .admin-topbar > a { min-height: 44px; font-size: .875rem; }
+  .admin-layout .admin-page-content { padding: 28px 5%; }
+  .admin-layout .admin-heading > div > p:last-child { font-size: 1rem; max-width: none; }
+  .admin-layout .inventory-row, .admin-layout .inventory-table-header { grid-template-columns: minmax(140px, 1fr) 85px 140px; gap: 10px; }
+  .admin-layout .inventory-category, .admin-layout .inventory-table-header > span:nth-child(2) { display: none; }
+  .admin-layout .inventory-toolbar { flex-wrap: wrap; }
+  .admin-layout .admin-search { flex-basis: 100%; max-width: none; }
+  .admin-layout .inventory-toolbar > select { flex: 1; max-width: none; margin-left: 0; }
+  .admin-layout .stat-card > span, .admin-layout .stat-card > small { font-size: .875rem; line-height: 1.6; }
+  .admin-layout .stat-card > span { min-height: 0; }
+  .admin-layout .sales-note p { font-size: .875rem; }
+  .admin-layout .inventory-bottom, .admin-layout .admin-footer { font-size: .875rem; }
+  .admin-layout .team-access-grid { grid-template-columns: minmax(0, 1fr); }
+  .home-hero .hero-description, .about-grid .prose, .equipment-teaser .prose, .network-grid .prose, .team-grid .prose, .principles p, .section-heading > p { font-size: 1rem; }
+  .home-hero .hero-presence, .solution-rail p, .hero-actions .text-link, .hero-actions .button, .equipment-teaser .button, .contact-grid .button, .footer-links { font-size: .875rem; }
+  .product-body .product-description, .catalog-search input { font-size: 1rem; }
+  .menu-toggle { min-height: 44px; min-width: 44px; }
+  .category-buttons button, .product-detail-link, .product-body .product-specs span { font-size: .875rem; }
+  .category-buttons button, .product-detail-link { min-height: 44px; }
+  .results-toolbar select { min-height: 44px; font-size: 1rem; max-width: 100%; }
+}
+
+@media (max-width: 600px) {
+  .auth-layout .auth-story { min-height: 0; padding: 22px 7%; flex-direction: row; align-items: center; gap: 16px; }
+  .auth-layout .auth-story > div, .auth-layout .auth-decoration { display: none; }
+  .auth-layout .auth-story > .text-link { font-size: .875rem; min-height: 44px; }
+  .auth-layout .auth-form-side { padding: 28px 7%; }
+  .auth-layout .auth-copyright { font-size: .75rem; margin-top: 28px; }
+  .admin-layout .sidebar-user .user-avatar { display: none; }
+  .admin-layout .sidebar-user strong { max-width: 85px; }
+  .admin-layout .admin-sidebar nav.is-open { grid-template-columns: minmax(0, 1fr); }
+  .admin-layout .admin-topbar > span { display: none; }
+  .admin-layout .admin-topbar { justify-content: flex-end; }
+  .admin-layout .admin-stats { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+  .admin-layout .stat-card { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 6px 14px; padding: 16px; }
+  .admin-layout .stat-card > span, .admin-layout .stat-card > small { display: block; min-height: 0; }
+  .admin-layout .stat-card > strong { grid-column: 2; grid-row: 1 / 3; font-size: 2rem; }
+  .admin-layout .stat-card > small { grid-column: 1; }
+  .admin-layout .inventory-table-header { display: none; }
+  .admin-layout .inventory-tabs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; padding-inline: 12px; overflow: visible; }
+  .admin-layout .inventory-tabs button { min-width: 0; min-height: 90px; padding: 12px 0; white-space: normal; text-align: center; justify-content: center; flex-direction: column; line-height: 1.5; }
+  .admin-layout .inventory-tabs button > span { font-size: .875rem; margin-top: auto; }
+  .admin-layout .inventory-row { grid-template-columns: minmax(0, 1fr) auto; gap: 12px; padding: 18px 14px; }
+  .admin-layout .inventory-product { grid-column: 1 / -1; }
+  .admin-layout .inventory-product h3 { max-width: none; }
+  .admin-layout .inventory-row > .badge { grid-column: 1; margin-left: 0; font-size: .875rem; }
+  .admin-layout .inventory-actions { grid-column: 2; }
+  .admin-layout .inventory-bottom { flex-direction: column; align-items: flex-start; }
+  .admin-layout .team-access-panel, .admin-layout .registration-panel { padding: 18px; }
+  .admin-layout .team-user-actions { padding-left: 0; }
+  .admin-layout .team-user-actions button { flex: 1 1 120px; }
+  .modal { width: calc(100vw - 16px); max-width: calc(100vw - 16px); max-height: 94svh; max-height: 94dvh; }
+  .modal .modal-header { padding: 16px; gap: 12px; }
+  .modal .editor-layout { padding: 18px 16px; }
+  .modal .modal-actions { display: grid; grid-template-columns: auto minmax(0, 1fr); padding-inline: 16px; gap: 8px; }
+  .modal .modal-actions .button { font-size: .875rem; padding: 10px; gap: 6px; }
+  .modal .save-hint { display: none; }
+  .home-hero .hero-actions { align-items: flex-start; flex-direction: column; gap: 12px; }
+  .home-hero, .home-hero .hero-container { min-height: 760px; }
+  .home-hero .hero-container { padding-bottom: 100px; }
+  .home-hero .hero-eyebrow { font-size: .75rem; }
+  .contact-grid .button { white-space: normal; padding: 12px 20px; }
+}

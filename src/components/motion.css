@@ -1,0 +1,25 @@
+.reading-progress{position:fixed;inset:0 0 auto;height:3px;z-index:110;pointer-events:none}
+.reading-progress span{display:block;width:100%;height:100%;background:var(--red);transform:scaleX(0);transform-origin:left}
+.back-to-top{position:fixed;bottom:24px;right:24px;z-index:80;width:48px;height:48px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;background:var(--paper);box-shadow:0 6px 24px #2c292515;opacity:0;visibility:hidden;translate:0 12px;transition:opacity .25s,translate .25s,visibility .25s,background .25s,color .25s}
+.back-to-top.is-visible{opacity:1;visibility:visible;translate:0 0}.back-to-top:hover{background:var(--ink);color:white}
+.home-hero .hero-art{translate:var(--pointer-x,0) var(--pointer-y,0);transition:translate .7s cubic-bezier(.2,.7,.2,1)}
+.solution-finder{display:grid;grid-template-columns:1fr 1fr;gap:40px;padding:32px;margin:0 0 42px;border:1px solid var(--line);border-radius:16px;background:var(--paper)}
+.finder-controls>p{font-size:16px;font-weight:600;margin-bottom:20px}.finder-options{display:flex;flex-wrap:wrap;gap:10px}
+.finder-options button{display:flex;align-items:center;gap:10px;min-height:46px;padding:10px 16px;border:1px solid var(--line);border-radius:24px;background:transparent;font-size:14px;transition:background .2s,border-color .2s,color .2s,translate .2s}
+.finder-options button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:white}.finder-options button:hover{border-color:var(--ink);translate:0 -2px}
+.finder-result{border-left:1px solid var(--line);padding-left:40px;display:flex;align-items:center;min-height:210px}.finder-copy{animation:finder-enter .35s ease both}.finder-copy h3{font-size:26px;letter-spacing:-.04em;line-height:1.2}.finder-copy p{font-size:16px;line-height:1.7;color:var(--muted);margin:14px 0 20px}.finder-copy .button{font-size:14px;white-space:normal;text-align:center}
+@keyframes finder-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+@media(hover:hover) and (pointer:fine){
+  .system-card .cover-symbol{transition:rotate .6s cubic-bezier(.2,.7,.2,1),scale .6s}.system-card:hover .cover-symbol{rotate:14deg;scale:1.1}
+  .solution-rail>a,.principles article,.equipment-categories a,.product-card{transition:translate .3s,box-shadow .3s,border-color .3s}
+  .solution-rail>a:hover,.equipment-categories a:hover{translate:0 -4px;box-shadow:0 12px 24px #2c292508}
+  .principles article:hover{translate:0 -3px}.product-card:hover{box-shadow:0 14px 32px #2c292512;border-color:#cabbaa}
+  .system-card:focus-visible .circle-arrow,.system-card:hover .circle-arrow{rotate:45deg}.circle-arrow{transition:rotate .3s,background .3s,color .3s}
+}
+.button:active,.finder-options button:active{scale:.97}.button{transition:transform .25s,background .25s,box-shadow .25s,scale .15s}
+.catalog-search{transition:border-color .25s,box-shadow .25s}.catalog-search:focus-within{border-color:var(--red);box-shadow:0 0 0 3px #e6352610}
+.modal[open]{animation:finder-enter .25s ease both}.modal[open]::backdrop{animation:backdrop-enter .25s ease both}
+@keyframes backdrop-enter{from{opacity:0}to{opacity:1}}
+@media(max-width:700px){.solution-finder{grid-template-columns:1fr;padding:22px;gap:25px}.finder-result{padding:25px 0 0;border-left:0;border-top:1px solid var(--line);min-height:235px}.finder-options button{flex:1 1 42%;padding:10px 12px}.finder-copy h3{font-size:24px}.back-to-top{right:16px;bottom:16px;width:44px;height:44px}}
+.systems-section .finder-options button[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
+@media(prefers-reduced-motion:reduce){.home-hero .hero-art{translate:0 0}.back-to-top{transition:none}.button:active,.finder-options button:active{scale:1}.system-card:hover .cover-symbol{rotate:0deg;scale:1}.solution-rail>a:hover,.equipment-categories a:hover,.principles article:hover,.finder-options button:hover{translate:0 0}.system-card:hover .circle-arrow{rotate:0deg}}
